@@ -1,0 +1,10 @@
+{
+  "name": "bizops-sop-generator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BizOps AI SOP Generator — turns a process description into a complete, professional Standard Operating Procedure: purpose, scope, roles, prerequisites, numbered steps, edge cases, and success metrics, powered by Claude.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.110.0",
+    "@vercel/node": "^5.8.0"
+  }
+}

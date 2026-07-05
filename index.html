@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BizOps AI · SOP Generator</title>
+  <meta name="description" content="Describe any business process; get a complete, professional Standard Operating Procedure — purpose, scope, roles, prerequisites, numbered steps, edge cases, and success metrics — powered by Claude." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232a78d6'/%3E%3Ctext x='16' y='23' font-size='18' font-family='sans-serif' font-weight='800' fill='white' text-anchor='middle'%3E%E2%89%A3%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/app.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="logo">≣</span> BizOps AI <span class="sub">SOP Generator</span></div>
+    <div class="spacer"></div>
+    <span class="badge"><span class="dot"></span> Powered by Claude</span>
+  </header>
+
+  <main class="wrap">
+    <div class="hero">
+      <h1>SOP Generator</h1>
+      <p>Describe a process in plain language. Get a complete, professional Standard Operating Procedure in seconds — purpose, scope, roles &amp; responsibilities, prerequisites, numbered steps, edge cases, and success metrics you can hand to the team.</p>
+    </div>
+
+    <section class="card input-card">
+      <div class="field" style="margin-bottom:14px">
+        <label for="processName">Process name</label>
+        <input id="processName" type="text" placeholder="e.g. Customer refund request handling" autocomplete="off" />
+      </div>
+
+      <div class="notes-head">
+        <label for="description">Describe the process</label>
+        <button class="link-btn" id="loadExample" type="button">Load example</button>
+      </div>
+      <textarea id="description" placeholder="Explain how the process works today (or should work). Who's involved, what triggers it, the main steps, any rules or exceptions. Bullet points or a paragraph both work."></textarea>
+
+      <div class="field" style="margin-top:14px">
+        <label for="team">Team / tools involved <span class="opt">(optional)</span></label>
+        <input id="team" type="text" placeholder="e.g. Support, Finance · Zendesk, Stripe, Salesforce" autocomplete="off" />
+      </div>
+
+      <div class="actions">
+        <button class="btn" id="generate" type="button">Generate SOP</button>
+        <button class="btn ghost" id="sample" type="button">See sample</button>
+        <span class="hint">Claude drafts a full SOP from your description — or hit <em>See sample</em> for an instant example.</span>
+      </div>
+
+      <div id="error" class="banner error" style="display:none"><span class="i">!</span><span id="errorText"></span></div>
+    </section>
+
+    <section id="results"></section>
+
+    <p class="foot-note">BizOps AI · SOP Generator — AI-generated draft. Review roles, steps &amp; edge cases before rollout.</p>
+  </main>
+
+  <script src="assets/sop.js"></script>
+</body>
+</html>
